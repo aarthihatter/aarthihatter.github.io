@@ -3,12 +3,12 @@
   --text: #111827;
   --body: #1f2937;
   --muted: #6b7280;
-  --border: #e5e7eb;
+  --border: #f0f0f3;
   --accent: #2563eb;
   --accent-strong: #1d4ed8;
   --active: #2563eb;
   --quote: #c026d3;
-  --grad: linear-gradient(90deg, #2563eb, #c026d3, #ec4899);
+  --grad: linear-gradient(90deg, #8ab0f5, #c99ae8, #f2a3c8);
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
@@ -129,18 +129,18 @@ h1 {
   display: block;
   position: relative;
   background: var(--bg);
-  border: 1px solid #e8eaf0;
+  border: 1px solid #f0f0f3;
   border-radius: 16px;
   padding: 22px 24px;
   color: var(--text);
   text-decoration: none;
-  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px -8px rgba(16, 24, 40, 0.08);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03), 0 8px 24px -8px rgba(16, 24, 40, 0.05);
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
-.card:focus-within { border-color: var(--accent); }
+.card:focus-within { border-color: #c9d6f2; }
 .card:hover {
-  border-color: #bfdbfe;
-  box-shadow: 0 2px 4px rgba(16, 24, 40, 0.05), 0 16px 40px -12px rgba(37, 99, 235, 0.15);
+  border-color: #e4e9f6;
+  box-shadow: 0 2px 4px rgba(16, 24, 40, 0.04), 0 16px 40px -12px rgba(37, 99, 235, 0.08);
   transform: translateY(-2px);
   text-decoration: none;
 }
@@ -171,17 +171,17 @@ h1 {
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 .card:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
-.card .title { font-family: var(--sans); font-size: 20px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
-.card .title:hover { color: var(--accent); }
+.card .title { font-family: var(--sans); font-size: 20px; font-weight: 700; margin-bottom: 6px; color: var(--text); text-decoration: none; }
+.card .title:hover { color: var(--text); text-decoration: none; }
 .card .desc { color: var(--muted); font-size: 14px; }
 .pdf-link {
   font-size: 13px;
   color: var(--muted);
-  border-bottom: 1px dotted #c3c7d1;
+  border-bottom: 1px dotted #d4d7de;
   padding-bottom: 1px;
   transition: color 0.15s, border-color 0.15s;
 }
-.pdf-link:hover { color: var(--blue); border-color: var(--blue); }
+.pdf-link:hover { color: #4b5563; border-color: #9ca3af; }
 
 /* Point of view */
 .pov-block { max-width: 720px; margin-bottom: 48px; }
@@ -251,7 +251,7 @@ article h1 { font-size: 52px; font-weight: 400; margin-bottom: 8px; }
 .disclaimer {
   font-family: var(--sans);
   background: #f8fafc;
-  border: 1px solid #dbeafe;
+  border: 1px solid #e8eef8;
   border-radius: 8px;
   padding: 10px 14px;
   font-size: 12px;
@@ -351,7 +351,7 @@ footer a:hover { color: #6b7280; }
 }
 .contact-card {
   background: var(--bg);
-  border: 1px solid #dbeafe;
+  border: 1px solid #e8eef8;
   border-radius: 16px;
   padding: 28px 32px;
   margin-top: 64px;
@@ -366,7 +366,7 @@ footer a:hover { color: #6b7280; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  border: 1px solid #bfdbfe;
+  border: 1px solid #e0e7f5;
   border-radius: 999px;
   padding: 8px 18px;
   font-size: 14px;
@@ -374,8 +374,8 @@ footer a:hover { color: #6b7280; }
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
-.pill-button:hover { background: #eff6ff; border-color: #93c5fd; text-decoration: none; }
-.pill-button .arrow { color: #c026d3; }
+.pill-button:hover { background: #f7f9fd; border-color: #c9d6f2; text-decoration: none; }
+.pill-button .arrow { color: #d98ab8; }
 
 @media (max-width: 700px) {
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
