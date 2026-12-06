@@ -273,14 +273,17 @@ article ol li strong { font-weight: 600; }
   font-style: italic;
   color: var(--quote);
   text-align: center;
-  margin: 48px auto;
-  max-width: 30ch;
+  width: 65ch;
+  max-width: 100%;
+  margin: 48px 0;
 }
 .closing {
   text-align: center;
   font-size: 15px;
   color: var(--text);
-  margin-top: 48px;
+  width: 65ch;
+  max-width: 100%;
+  margin: 48px 0;
 }
 
 /* Footer */
