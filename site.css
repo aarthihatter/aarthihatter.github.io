@@ -1,13 +1,14 @@
 :root {
   --bg: #ffffff;
-  --text: #1f2937;
+  --text: #111827;
   --body: #1f2937;
   --muted: #6b7280;
   --border: #e5e7eb;
-  --accent: #0f766e;
-  --accent-strong: #115e59;
-  --active: #0f766e;
-  --quote: #4e7c7c;
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
+  --active: #2563eb;
+  --quote: #c026d3;
+  --grad: linear-gradient(90deg, #2563eb, #c026d3, #ec4899);
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
@@ -27,9 +28,12 @@ body {
 
 .container { max-width: 960px; margin: 0 auto; padding: 0 32px; }
 
-/* Accent text */
+/* Gradient text */
 .grad {
-  color: var(--accent);
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 /* Nav */
@@ -127,8 +131,8 @@ h1 {
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 .card:hover {
-  border-color: #b8d4d4;
-  box-shadow: 0 2px 4px rgba(16, 24, 40, 0.05), 0 16px 40px -12px rgba(15, 118, 110, 0.15);
+  border-color: #bfdbfe;
+  box-shadow: 0 2px 4px rgba(16, 24, 40, 0.05), 0 16px 40px -12px rgba(37, 99, 235, 0.15);
   transform: translateY(-2px);
   text-decoration: none;
 }
@@ -198,6 +202,7 @@ a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 /* Essay / post body */
+article { max-width: 720px; }
 article h1 { font-size: 52px; font-weight: 400; margin-bottom: 8px; }
 .essay-subtitle { font-size: 19px; color: #4b5563; margin-bottom: 16px; }
 .byline {
@@ -214,8 +219,8 @@ article h1 { font-size: 52px; font-weight: 400; margin-bottom: 8px; }
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: #e6f2f2;
-  border: 1px solid #b8d4d4;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
   border-radius: 999px;
   padding: 2px 10px;
   font-size: 11px;
@@ -224,10 +229,10 @@ article h1 { font-size: 52px; font-weight: 400; margin-bottom: 8px; }
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
-.pdf-pill:hover { background: #d3e8e8; border-color: #9cc4c4; text-decoration: none; }
+.pdf-pill:hover { background: #dbeafe; border-color: #93c5fd; text-decoration: none; }
 .disclaimer {
-  background: #f4f8f8;
-  border: 1px solid #c9d8d8;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
   border-radius: 8px;
   padding: 10px 14px;
   font-size: 12px;
@@ -243,7 +248,7 @@ article h1 { font-size: 52px; font-weight: 400; margin-bottom: 8px; }
   color: var(--accent);
   margin-bottom: 6px;
 }
-article p { max-width: 65ch; color: var(--body); }
+article p { max-width: none; color: var(--body); }
 article h2 {
   margin-top: 40px;
   margin-bottom: 14px;
@@ -257,7 +262,7 @@ article ol li {
   position: relative;
   padding-left: 28px;
   margin-bottom: 14px;
-  max-width: 62ch;
+  max-width: none;
 }
 article ol li::before {
   content: counter(item) ".";
@@ -273,16 +278,14 @@ article ol li strong { font-weight: 600; }
   font-style: italic;
   color: var(--quote);
   text-align: center;
-  width: 65ch;
-  max-width: 100%;
+  width: 100%;
   margin: 48px 0;
 }
 .closing {
   text-align: center;
   font-size: 15px;
   color: var(--text);
-  width: 65ch;
-  max-width: 100%;
+  width: 100%;
   margin: 48px 0;
 }
 
@@ -312,7 +315,10 @@ footer {
   margin-bottom: 28px;
 }
 .about-left .grad-headline {
-  color: var(--accent);
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .portrait {
   width: 100%;
@@ -323,7 +329,7 @@ footer {
 }
 .contact-card {
   background: var(--bg);
-  border: 1px solid #c9d8d8;
+  border: 1px solid #dbeafe;
   border-radius: 16px;
   padding: 28px 32px;
   margin-top: 64px;
@@ -338,7 +344,7 @@ footer {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  border: 1px solid #b8d4d4;
+  border: 1px solid #bfdbfe;
   border-radius: 999px;
   padding: 8px 18px;
   font-size: 14px;
@@ -346,8 +352,8 @@ footer {
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
-.pill-button:hover { background: #f0f7f7; border-color: #9cc4c4; text-decoration: none; }
-.pill-button .arrow { color: var(--accent); }
+.pill-button:hover { background: #eff6ff; border-color: #93c5fd; text-decoration: none; }
+.pill-button .arrow { color: #c026d3; }
 
 @media (max-width: 700px) {
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
