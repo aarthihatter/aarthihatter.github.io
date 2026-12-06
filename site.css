@@ -163,6 +163,7 @@ h1 {
   text-transform: uppercase;
   font-weight: 600;
 }
+.tag-muted { color: var(--muted); }
 .card .arrow {
   color: var(--accent);
   font-size: 15px;
