@@ -311,16 +311,18 @@ article ol li strong { font-weight: 600; }
 
 /* Footer */
 footer {
-  border-top: 1px solid var(--border);
-  padding: 32px 0 48px;
-  margin-top: 80px;
-  color: var(--muted);
-  font-size: 14px;
+  border-top: 1px solid #f1f1f4;
+  padding: 28px 0 40px;
+  margin-top: 72px;
+  color: #a3a3ad;
+  font-size: 13px;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
 }
+footer a { color: #a3a3ad; }
+footer a:hover { color: #6b7280; }
 
 /* About */
 .about-grid {
